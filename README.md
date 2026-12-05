@@ -2,11 +2,30 @@
 
 ###
 
-<p align="center">I'm a Bachelor's of Software Engineering student, from Belgrade, Serbia</p>
+<p align="center">Backend developer from Belgrade, Serbia<br>
+  Backend Trainee at NETCONOMY · MSc student in Software Engineering and AI at FON</p>
+
+  <p align="center">
+    <a href="https://linkedin.com/in/stefan-marinkovic-2f2g5h8j8k3">LinkedIn</a>
+  </p>
 
 ###
 
+<h2 align="center">About me</h2>
 
+- I build backend systems in **Java/Spring** at work and in **Python** in my own projects
+- My BSc thesis was a real-time messaging platform: an Erlang/OTP server with a hand-written WebSocket implementation, a Spring Boot service and WebRTC voice and video calls
+- I care about tests, security fundamentals and tools that make large codebases easier to understand
+
+###
+
+<h2 align="center">Projects</h2>
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Whatsapp_clone](https://github.com/sm20220038/Whatsapp_clone) | BSc thesis: real-time messaging with an Erlang/OTP server and a hand-written WebSocket implementation (RFC 6455), a Spring Boot service, JWT auth across both services and WebRTC voice and video calls; 166 JUnit 5 tests | Erlang, Java, Spring Boot, React, WebRTC, MySQL |
+| [hybris_code_map](https://github.com/sm20220038/hybris_code_map) | Offline code map for SAP Commerce and Spring: maps beans, item types and call flows into one HTML viewer. Built with Claude Code | Java, JavaParser, Maven |
+| [github_activity_dashboard](https://github.com/sm20220038/github_activity_dashboard) | Flask REST API with JWT and role-based access, Reflex frontend, four Docker services | Python, Flask, MySQL, Docker, Nginx |
 
 ###
 
